@@ -4,6 +4,8 @@
 
 這不是預測器。每一手的期望值是負的。
 
+* **Technical Article**: [香港網上百家樂按帳算：八副牌 416 張，不是看路 (Medium)]([(https://medium.com/@ApexSX/list/reading-list)
+* 
 ## 狀態機
 
 先閒後莊。點數取個位，10、J、Q、K 算 0。任一家起手 8 或 9，雙方不補。
