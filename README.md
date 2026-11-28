@@ -4,7 +4,7 @@
 
 這不是預測器。每一手的期望值是負的。
 
-* **Technical Article**: [香港網上百家樂按帳算：八副牌 416 張，不是看路 (Medium)]([(https://medium.com/@ApexSX/list/reading-list)
+* **Technical Article**: [香港網上百家樂按帳算：八副牌 416 張，不是看路 (Medium)](https://medium.com/@ApexSX/%E9%A6%99%E6%B8%AF%E7%B6%B2%E4%B8%8A%E7%99%BE%E5%AE%B6%E6%A8%82%E6%8C%89%E5%B8%B3%E7%AE%97-%E5%85%AB%E5%89%AF%E7%89%8C-416-%E5%BC%B5-%E4%B8%8D%E6%98%AF%E7%9C%8B%E8%B7%AF-977e4aa4e331)
 * 
 ## 狀態機
 
