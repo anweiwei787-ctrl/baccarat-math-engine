@@ -1,0 +1,56 @@
+{
+  "theoretical": {
+    "decks": 8,
+    "cards": 416,
+    "edges": {
+      "banker_5pct": 0.010579,
+      "player": 0.012351,
+      "no_commission_banker": 0.014581,
+      "tie_8_to_1": 0.143596,
+      "pair_11_to_1": 0.1036
+    },
+    "banker_six_share_of_hands": 0.0539,
+    "banker_six_share_of_banker_wins": 0.1175,
+    "tie_rate": 0.0952,
+    "decisive_banker": 0.5068,
+    "rollover_example": {
+      "required_turnover": 80000,
+      "expected_loss": 846.32,
+      "expected_remainder": 3153.68
+    },
+    "bare_1x_example": {
+      "required_turnover": 2000,
+      "expected_loss": 21.158,
+      "expected_remainder": 1978.842
+    },
+    "martingale": {
+      "decisive_loss_rate": 0.4932,
+      "capital_units_for_8_losses": 255,
+      "one_sequence_bust_probability": 0.0035009389972660366
+    }
+  },
+  "simulation": {
+    "hands": 680000,
+    "shoes": 8578,
+    "seed": 20261128,
+    "rates": {
+      "player": 0.4468985294117647,
+      "banker": 0.4580279411764706,
+      "tie": 0.09507352941176471,
+      "banker_six": 0.05364411764705882,
+      "player_pair": 0.07528382352941176,
+      "banker_pair": 0.07463529411764706
+    },
+    "banker_six_of_banker_wins": 0.1171197493088978,
+    "house_edge": {
+      "banker": 0.011771985294175853,
+      "player": 0.011129411764705882,
+      "no_commission": 0.01569264705882353,
+      "tie": 0.14433823529411766,
+      "pair": 0.09659411764705883
+    },
+    "turnover_per_unit_stake": 0.8820250735300277,
+    "hands_per_unit_rollover": 1.1337546176525515,
+    "martingale_8_ruin_share_of_shoes": 0.11273024014921894
+  }
+}
